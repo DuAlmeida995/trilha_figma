@@ -86,7 +86,7 @@ Com o componente criado, clique com o botão direito no `miolo` e escolha **Conv
 
 Sua página `Componentes` agora deve ter: `botao`, `dia`, `estrela`, `item_prato`, `modal`, `fila`, `tag` e as `foto/...`. Alinhe tudo, deixe espaço entre eles e, se quiser caprichar, coloque um título em cima de cada grupo.
 
-Isso aí que você acabou de fazer tem nome chique: **design system**. Pequenininho, mas é um. Pode colocar no LinkedIn.
+Isso aí que você acabou de fazer tem nome chique: **design system**. Pequenininho, mas é um. ~~Já pode colocar no LinkedIn.~~
 
 ---
 **Próximo passo:** temos todas as peças, bora montar. Siga para a [Aula 6: Montando as Telas](aula6_montando_as_telas.md).
