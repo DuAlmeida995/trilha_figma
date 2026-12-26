@@ -25,7 +25,7 @@ Agora a pegadinha: ser aprovado **não** muda o seu plano sozinho. Você ainda p
 6. Na barra lateral esquerda, clique na etiqueta **Free**, ao lado do nome do seu time.
 7. Escolha o plano **Education** e vá até **Complete upgrade**.
 
-Pronto! Se a etiqueta **Free** sumiu, deu certo, e você tem os recursos avançados (como o Dev Mode completo) sem pagar nada.
+Pronto! Se tudo ocorreu certo, agora você terá os recursos avançados (como o Dev Mode completo) sem pagar nada.
 
 > **Fique esperto:**
 > - A verificação vale por **um ano**. Depois disso, se ainda for estudante, é só pedir de novo.
