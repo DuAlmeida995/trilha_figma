@@ -21,10 +21,8 @@ O objetivo deste material é fornecer uma base sólida para que você possa ente
 ## Ferramentas Utilizadas
 
 - **Figma (Browser ou Desktop)**: a plataforma principal onde desenhamos e prototipamos. Funciona direto no navegador ou como aplicativo instalado.
-- **Figma App (Mobile)**: um aplicativo para o seu celular que permite testar (espelhar) os protótipos interativos na palma da mão em tempo real.
-- **Plugins da Comunidade**: mini-ferramentas que instalamos dentro do Figma para automatizar tarefas (como remover fundos de imagens, gerar paletas de cores ou exportar assets para as engines).
 
-Todas essas ferramentas possuem versões gratuitas e serão utilizadas ao longo do material. Se você ainda não tem uma conta no Figma, não se preocupe! Assim que iniciarmos o guia prático, vamos orientá-lo passo a passo sobre como criar sua conta e configurar seu espaço de trabalho sem complicações.
+Se você ainda não tem uma conta no Figma, não se preocupe! Assim que iniciarmos o guia prático, vamos orientá-lo passo a passo sobre como criar sua conta e configurar seu espaço de trabalho sem complicações.
 
 ## Estrutura do Material
 
