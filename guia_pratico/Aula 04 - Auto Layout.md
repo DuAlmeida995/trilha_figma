@@ -10,7 +10,7 @@ Alguém pede para trocar o texto de um botão. O que acontece? (gifs abaixo, por
 
 ![botão sem auto layout deixando o texto vazar e botão com auto layout crescendo junto](assets/botao_cresce.gif)
 
-Sem Auto Layout, você arruma o retângulo na mão. Uma vez, tudo bem. Em 40 botões, você tranca o curso.
+Sem Auto Layout, você arruma o retângulo na mão. Uma vez, tudo bem. Em 40 botões, você já quer trancar o curso.
 
 ## Fazendo o botão
 
