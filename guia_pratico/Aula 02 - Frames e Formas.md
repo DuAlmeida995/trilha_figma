@@ -17,10 +17,6 @@ Tudo no Figma mora dentro de um [Frame](../glossario_conceitos/frame.md). Na pá
 3. Dois cliques no nome dele e renomeie para `Cardápio`.
 4. Em **Fill**, troque o branco por `#DCE9F2`.
 
-Reserve. A gente volta nela na [Aula 6](<Aula 06 - Montando as Telas.md>).
-
-> Por que 390 × 844 e não o tamanho real da tela do celular, que tem muito mais pixels? Porque o Figma trabalha com pixels lógicos, os mesmos do CSS. O celular multiplica por 2 ou 3 na hora de mostrar.
-
 ## A bandeja
 
 Agora vá para a página `Rascunho`, aperte `F` e desenhe um frame com estas propriedades:
