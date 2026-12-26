@@ -41,7 +41,7 @@ O gap também é o motivo de listas serem tão gostosas de editar: (gif abaixo d
 
 ## Hug, Fill e Fixed
 
-Essa é a parte que mais dá nó. Cada elemento tem uma regra para a largura e outra para a altura:
+Essa parte dá uma dor de cabeça. Cada elemento tem uma regra para a largura e outra para a altura:
 
 ![botões com Hug, Fill e Fixed dentro de um mesmo card](assets/redimensionar.png)
 
