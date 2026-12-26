@@ -8,8 +8,8 @@
 * [Group](group.md) — Organização básica de elementos.
 * [Layer](layer.md) — A hierarquia e o empilhamento de camadas.
 
-* [Style](style.md) — Trabalhando com variáveis de cores, textos e efeitos.
-* [Component](component.md) — Criando elementos reutilizáveis (Classes).
+* [Styles](styles.md) — Trabalhando com variáveis de cores, textos e efeitos.
+* [Components](components.md) — Criando elementos reutilizáveis (Classes).
 * [Instance](instance.md) — Utilizando cópias de componentes (Objetos).
 * [Variant](variant.md) — Gerenciando estados e propriedades (Props).
 * [Slot](slot.md) — Técnica para criar espaços reservados dentro de componentes.
