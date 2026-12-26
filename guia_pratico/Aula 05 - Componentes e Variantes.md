@@ -2,7 +2,7 @@
 
 Voltar ao [Guia Prático](README.md)
 
-Na aula passada você fez as peças. Nessa, a gente transforma elas em peças de Lego. Para quem está fazendo POO: um [Componente](../glossario_conceitos/components.md) é a classe, uma [Instância](../glossario_conceitos/instace.md) é o objeto. É só isso, e o Figma nem te obriga a escrever getter! (ba dum tss)
+Para quem está fazendo ou manja de COO: um [Componente](../glossario_conceitos/components.md) é a classe, uma [Instância](../glossario_conceitos/instace.md) é o objeto. É só isso, e o Figma nem te obriga a escrever getter! (ba dum tss)
 
 ## Do botão ao componente
 
@@ -78,9 +78,7 @@ Dentro dele, de cima para baixo e todos com W em Fill:
 - `miolo`: um frame vazio, com Auto Layout vertical. Como ele está vazio, vai sumir de tão pequeno. Na setinha do **H**, escolha **Add min height** e coloque 46.
 - `botoes`: um `botao` principal e um `botao` do tipo `texto`, vertical, gap 4. No segundo, crie o boolean `mostrar segundo botão`.
 
-Com o componente criado, clique com o botão direito no `miolo` e escolha **Convert to slot** (ou `Ctrl + Shift + S`). A partir daí, em qualquer instância do modal, você pode jogar coisas lá dentro sem quebrar o vínculo com o mestre. É o `children` do React.
-
-> Os slots nativos são novidade de 2026. Se você encontrar um projeto mais antigo, vai ver o mesmo resultado feito com um componente quadradinho tracejado e Instance swap, que é a técnica explicada no glossário. As duas funcionam.
+Com o componente criado, clique com o botão direito no `miolo` e escolha **Convert to slot** (ou `Ctrl + Shift + S`). A partir daí, em qualquer instância do modal, você pode jogar coisas lá dentro sem quebrar o vínculo com o mestre.
 
 ## Arrumação da página Componentes
 
