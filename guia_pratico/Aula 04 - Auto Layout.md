@@ -35,7 +35,7 @@ Edite o texto e veja o botão ir junto. Guarde ele aí.
 
 **Padding** é o espaço entre a borda e o conteúdo. **Gap** é o espaço entre um item e o próximo. São exatamente o `padding` e o `gap` do CSS, com o mesmo nome e tudo.
 
-O gap também é o motivo de listas serem tão gostosas de editar:
+O gap também é o motivo de listas serem tão gostosas de editar: (gif abaixo dê play please)
 
 ![ao apagar um item da lista, os de baixo sobem sozinhos](assets/lista_gap.gif)
 
