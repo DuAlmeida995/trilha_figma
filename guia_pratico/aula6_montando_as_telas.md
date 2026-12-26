@@ -81,11 +81,11 @@ Coloque `topo`, `azulejos` (tem no [kit](assets/kit)) e `corpo` em sequência, `
 
 Ele vai ter uns 1070 de altura, mais que os 844 da tela. **Está certo.** O que sobra é justamente o que a pessoa vai rolar. Só confira se o **Clip content** do `Cardápio` está ligado, senão o resto fica pendurado para fora.
 
-### A almôndega fugitiva
+### A almôndega fujona
 
 Agora uma coisa que parece errada: na lista de camadas, tire o grupo `almondega` de dentro da `bandeja` e arraste para ficar direto dentro do `Cardápio`, acima do `conteudo`. Depois coloque no lugar visualmente, em **X 209, Y 420**.
 
-Para quem olha, nada mudou. Para o Figma, a almôndega agora é filha da tela, e não da bandeja. O motivo está na próxima aula e é o meu truque favorito da trilha inteira.
+Para quem olha, nada mudou. Para o Figma, a almôndega agora é filha da tela, e não da bandeja. O motivo está na próxima aula e é um truque bem legal hehehe
 
 ### As abas
 
