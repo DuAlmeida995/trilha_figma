@@ -82,9 +82,9 @@ Se quiser ver todos os estilos do arquivo, clique no fundo do canvas, sem nada s
 
 Volte na bandeja da aula passada e na tela `Cardápio` e troque as cores soltas pelos estilos (quatro pontinhos de novo, só que agora escolhendo da lista). O fundo da tela, por exemplo, vira `Cor / Azulejo`.
 
-Quer ver a mágica? Edite o `Cor / Azulejo` para um rosa horroroso e olhe a tela mudar. Depois desfaça, por favor.
+Quer ver a mágica? Edite o `Cor / Azulejo` para um rosa horroroso e olhe a tela mudar. Depois desfaça ~~por favor~~.
 
-> **E esse tal de Variables que aparece em cima de Styles?** É o primo mais programador dos estilos. Uma variável guarda um valor puro (cor, número, texto, booleano) e pode ter **modos**, tipo claro e escuro, trocando tudo de uma vez. Para o BandEACH os estilos dão conta, mas se um dia alguém te pedir dark mode, é ali que você vai olhar.
+> **E esse tal de Variables que aparece em cima de Styles?** É o primo mais programador dos estilos. Uma variável guarda um valor puro (cor, número, texto, booleano) e pode ter **modos**, tipo claro e escuro, trocando tudo de uma vez. Para o BandEACH os estilos dão conta, mas se um dia alguém te pedir dark mode ou algo parecido, é ali que você vai olhar.
 
 ---
 **Próximo passo:** respire fundo e tome uma aguinha gelada, porque agora vem um dos recursos mais importante da trilha inteira. Siga para a [Aula 4: Auto Layout](aula4_auto_layout.md).
