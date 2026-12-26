@@ -103,7 +103,7 @@ O `conteudo` e as `abas` estão dentro de um frame sem Auto Layout, então quem 
 | `abas` | Left and right | Bottom |
 | `almondega` | Center | Top |
 
-E agora o teste mais satisfatório do Figma. Selecione o frame `Cardápio` e puxe a borda direita:
+E agora o teste mais satisfatório do Figma. Selecione o frame `Cardápio` e puxe a borda direita: (gif abaixo por favor dê play)
 
 ![tela esticando: sem constraints o conteúdo fica parado à esquerda, com constraints tudo acompanha](assets/constraints.gif)
 
