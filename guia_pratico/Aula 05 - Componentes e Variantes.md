@@ -1,8 +1,8 @@
 # Aula 5: Componentes e Variantes
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
-Para quem está fazendo ou manja de COO: um [Componente](../glossario_conceitos/components.md) é a classe, uma [Instância](../glossario_conceitos/instace.md) é o objeto. É só isso, e o Figma nem te obriga a escrever getter! (ba dum tss)
+Para quem está fazendo ou manja de COO: um [Componente](../glossario_conceitos/components.md) é a classe, uma [Instância](../glossario_conceitos/instance.md) é o objeto. É só isso, e o Figma nem te obriga a escrever getter! (ba dum tss)
 
 ## Do botão ao componente
 
@@ -12,7 +12,7 @@ Agora copie e cole ele algumas vezes. Cada cópia é uma instância. Mude o text
 
 ![ao mudar a cor do componente mestre, as três instâncias mudam e mantêm seus textos](assets/componente_instancias.png)
 
-A cor mudou em todas, mas os textos continuaram diferentes. Isso porque o texto que você mudou na instância virou um **override**, e o Figma respeita. (Desfaça a cor, o botão é Tomate.)
+A cor mudou em todas, mas os textos continuaram diferentes. Isso porque o texto que você mudou na instância virou um [**override**](../glossario_conceitos/instance.md), e o Figma respeita. (Desfaça a cor, o botão é Tomate.)
 
 ## Variantes: o mesmo botão, só que diferente
 
@@ -87,4 +87,4 @@ Sua página `Componentes` agora deve ter: `botao`, `dia`, `estrela`, `item_prato
 Isso aí que você acabou de fazer tem nome chique: **design system**. Pequenininho, mas é um. ~~Já pode colocar no LinkedIn.~~
 
 ---
-**Próximo passo:** temos todas as peças, bora montar. Siga para a [Aula 6: Montando as Telas](aula6_montando_as_telas.md).
+**Próximo passo:** temos todas as peças, bora montar. Siga para a [Aula 6: Montando as Telas](<Aula 06 - Montando as Telas.md>).

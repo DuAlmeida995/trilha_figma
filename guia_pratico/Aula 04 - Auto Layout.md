@@ -1,6 +1,6 @@
 # Aula 4: Auto Layout
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Se você só puder aprender uma coisa dessa trilha, que seja essa. E se você já sofreu com Flexbox, tenho uma boa notícia: você já sabe [Auto Layout](../glossario_conceitos/auto_layout.md), só não sabe onde ficam os botões.
 
@@ -17,7 +17,7 @@ Sem Auto Layout, você arruma o retângulo na mão. Uma vez, tudo bem. Em 40 bot
 1. Na página `Componentes`, escreva `Avaliar prato` com o estilo `Texto / Botão`, na cor Prato (branco).
 2. Com o texto selecionado, aperte `Shift + A`.
 
-Pronto, o texto ganhou um frame em volta. Agora ajuste no painel da direita:
+Pronto, o texto ganhou um [frame](../glossario_conceitos/frame.md) em volta. Agora ajuste no painel da direita:
 
 | Propriedade | Valor |
 |---|---|
@@ -110,4 +110,4 @@ Com o que você já sabe, faça estes dois e deixe na página `Componentes`. Os 
 
 
 ---
-**Próximo passo:** você fez um item de cardápio lindo (eba :D). Precisamos de cinco (poxa :( ). Siga para a [Aula 5: Componentes e Variantes](aula5_componentes_e_variantes.md) antes de apertar `Ctrl + D`.
+**Próximo passo:** você fez um item de cardápio lindo (eba :D). Precisamos de cinco (poxa :( ). Siga para a [Aula 5: Componentes e Variantes](<Aula 05 - Componentes e Variantes.md>) antes de apertar `Ctrl + D`.

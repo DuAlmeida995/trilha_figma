@@ -1,13 +1,13 @@
 # Aula 0: Primeiros Passos no Figma
 
-Bem-vindo(a) ao guia prático de Figma! Antes de começarmos a fazer nossas artes artisticas desenhando interfaces, criando frames, componentes e tudo mais, precisamos preparar o nosso ambientezinho de trabalho. 
+Bem-vindo(a) ao guia prático de Figma! Antes de começarmos a fazer nossas artes artisticas desenhando interfaces, criando [frames](../glossario_conceitos/frame.md), [componentes](../glossario_conceitos/components.md) e tudo mais, precisamos preparar o nosso ambientezinho de trabalho. 
 
 A boa notícia? O Figma é incrivelmente leve e você não precisa ter um PC que consegue rodar Clair Obscur Expedition 33 no máximo para poder utilizá-lo. Sendo possível inclusive, acessar o Figma pelo navegador mesmo,
 sem precisar instalar nada, caso assim você queira.
 
 ## 1. A Maracutaia de como conseguir Conta Pro no Figma sem gastar 1 centavo (Ou obrigado Deus por termos Email USP)
 
-O Figma tem um plano gratuito muitissimo bom, mas ele possui algumas limitações, como a quantidade de arquivos e páginas que você pode criar dentro de um time, além de não ser possível acessar o DevMode. Como somos
+O Figma tem um plano gratuito muitissimo bom, mas ele possui algumas limitações, como a quantidade de arquivos e páginas que você pode criar dentro de um time, além de não ser possível acessar o [DevMode](../glossario_conceitos/dev_mode.md). Como somos
 seres com muita sapiciência e esperteza que passou na USP, nós vamos usar o **Figma for Education**, que libera o plano **Professional de graça**.
 
 **Como garantir sua conta Pro:**
@@ -53,4 +53,4 @@ Com o Figma aberto, a tela inicial (Dashboard) pode parecer um pouco vazia no co
 Tudo pronto! Seu ambiente está configurado, você tem uma conta Pro, um arquivo em branco te esperando, e muita força e dedicação para aprender. Agora já podemos começar a sujar as mãos nas próximas aulas hehehe.
 
 ---
-**Próximo passo:** Vamos entender como organizar a nossa tela. Siga para a [Aula 1: Conhecendo a Interface](aula01_conhecendo_a_interface.md).
+**Próximo passo:** Vamos entender como organizar a nossa tela. Siga para a [Aula 1: Conhecendo a Interface](<Aula 01 - Conhecendo a Interface.md>).

@@ -1,6 +1,6 @@
 # Desafio Final
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 ## Objetivo
 
@@ -16,16 +16,16 @@ O rabisco diz **o que** a tela tem. Cor, tamanho, espaço, alinhamento e piadas 
 
 **A tela**
 
-- [ ] Crie o frame `Carteirinha`, de 390 × 844, usando só os estilos de cor e de texto que já existem no arquivo.
+- [ ] Crie o [frame](../glossario_conceitos/frame.md) `Carteirinha`, de 390 × 844, usando só os [estilos](../glossario_conceitos/styles.md) de cor e de texto que já existem no arquivo.
 - [ ] Faça o número de créditos ser a primeira coisa que a pessoa enxerga. Teste: feche os olhos, abra e veja para onde você olhou.
-- [ ] Use uma instância do `botao` para o "recarregar".
+- [ ] Use uma [instância](../glossario_conceitos/instance.md) do `botao` para o "recarregar".
 - [ ] Monte a lista de últimas refeições reaproveitando o `item_prato`. No lugar da nota, vai a data. Descubra um jeito de fazer isso **sem** dar detach.
 - [ ] Estique a tela para 500 de largura. Nada pode ficar para trás.
 
 **Os componentes**
 
-- [ ] Transforme a barra de `abas` em um componente com variantes, para cada tela mostrar a sua aba como ativa.
-- [ ] Crie um aviso de "acabaram seus créditos" usando o `modal` e o slot dele.
+- [ ] Transforme a barra de `abas` em um [componente](../glossario_conceitos/components.md) com [variantes](../glossario_conceitos/variant.md), para cada tela mostrar a sua aba como ativa.
+- [ ] Crie um aviso de "acabaram seus créditos" usando o `modal` e o [slot](../glossario_conceitos/slot.md) dele.
 
 **O protótipo**
 

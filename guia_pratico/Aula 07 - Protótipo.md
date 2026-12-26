@@ -1,10 +1,10 @@
 # Aula 7: Dando Vida, o Protótipo
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 ![as três telas ligadas por linhas azuis: almôndega para Prato, botão avaliar para Avaliação](assets/fluxo.png)
 
-Troque a aba **Design** por **Prototype** no painel direito e bora.
+Troque a aba **Design** por [**Prototype**](../glossario_conceitos/prototype.md) no painel direito e bora.
 
 ## Primeiro, a rolagem
 
@@ -45,7 +45,7 @@ Dê play e toque na almôndega. Se tudo deu certo, ela sai da bandeja, cresce e 
 
 ![a mesma camada almondega em duas telas, com o Figma preenchendo o movimento entre elas](assets/smart_animate.png)
 
-O nome disso é **Smart animate**. O Figma compara as duas telas, procura camadas que sejam "a mesma coisa" e anima a diferença entre elas (posição, tamanho, rotação, opacidade e cor). O que não tem par só aparece ou desaparece aos poucos.
+O nome disso é **Smart animate**. O Figma compara as duas telas, procura [camadas](../glossario_conceitos/layer.md) que sejam "a mesma coisa" e anima a diferença entre elas (posição, tamanho, rotação, opacidade e cor). O que não tem par só aparece ou desaparece aos poucos.
 
 E como ele sabe que é a mesma coisa? Por dois critérios:
 
@@ -60,13 +60,13 @@ O Smart animate **não** funciona junto com `Open overlay`. Por isso o pop-up us
 
 ## Estrelas que acendem
 
-Até aqui as estrelas do pop-up são só enfeite. Vamos usar um componente interativo, que é uma variante que troca para outra sozinha.
+Até aqui as estrelas do pop-up são só enfeite. Vamos usar um [componente](../glossario_conceitos/components.md) interativo, que é uma [variante](../glossario_conceitos/variant.md) que troca para outra sozinha.
 
 1. Na página `Componentes`, pegue as cinco `estrela` com gap Auto e transforme em um componente `avaliacao`.
 2. Crie variantes até ter seis, com a propriedade `nota` valendo `0`, `1`, `2`, `3`, `4` e `5`. Em cada uma, ligue a quantidade certa de estrelas cheias.
 3. Na aba **Prototype**, vá na variante `nota = 0`. Puxe a bolinha da **primeira estrela** até a variante `nota = 1`, a da segunda até `nota = 2` e assim por diante.
 4. Em todas, a ação é **Change to** e o gatilho é On tap. Ela só aparece entre variantes do mesmo componente.
-5. Volte na tela `Avaliação` e troque as estrelas soltas por uma instância do `avaliacao` com `nota = 0`.
+5. Volte na tela `Avaliação` e troque as estrelas soltas por uma [instância](../glossario_conceitos/instance.md) do `avaliacao` com `nota = 0`.
 
 Fazendo só isso, a pessoa consegue dar uma nota, mas não mudar de ideia. Para permitir, repita as ligações saindo das outras variantes também. São 25 fiozinhos no total e a tela vira literalmente um prato de macarrão, mas funciona.
 
@@ -82,4 +82,4 @@ Compare com esse: (gifabaixodêplayneleporfavor)
 **Para mandar para alguém:** no modo de apresentação, clique em **Share prototype** e copie o link. A pessoa não precisa saber usar o Figma.
 
 ---
-**Próximo passo:** agora que está decidido como o app funciona, dá para começar a programar. Siga para a [Aula 8: Do Figma para o Código](aula8_do_figma_para_o_codigo.md).
+**Próximo passo:** agora que está decidido como o app funciona, dá para começar a programar. Siga para a [Aula 8: Do Figma para o Código](<Aula 08 - Do Figma Para o Código.md>).

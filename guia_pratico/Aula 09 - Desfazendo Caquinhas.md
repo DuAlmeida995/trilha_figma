@@ -1,6 +1,6 @@
 # Aula 9: Desfazendo Caquinhas
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Lá estava você, arrastando frames com a elegância de um bailarino, até que... a tela inteira virou uma tirinha de 3 pixels de largura e a almôndega foi parar em outra dimensão.
 
@@ -14,16 +14,16 @@ Se foi ontem, clique na setinha ao lado do nome do arquivo e abra **Show version
 
 ## SOCORRO! Meu elemento sumiu!!!
 
-Procure ele na lista de camadas da esquerda e verifique, nessa ordem:
+Procure ele na lista de [camadas](../glossario_conceitos/layer.md) da esquerda e verifique, nessa ordem:
 
 1. O **olhinho** está fechado? Abra.
 2. Ele está **atrás** de outra coisa? Aperte `]` para trazer para frente.
-3. Ele saiu da borda de um frame com **Clip content**? Selecione e olhe o X e o Y. Se estiver em -4000, digite 0.
+3. Ele saiu da borda de um [frame](../glossario_conceitos/frame.md) com **Clip content**? Selecione e olhe o X e o Y. Se estiver em -4000, digite 0.
 4. Nem na lista está? Então foi apagado. Volte uma casa, para o item de cima.
 
 ## SOCORRO! Não consigo arrastar o elemento para onde eu quero!!!
 
-Ele está dentro de um Auto Layout, e lá dentro quem manda na posição é o Auto Layout. Você tem três saídas:
+Ele está dentro de um [Auto Layout](../glossario_conceitos/auto_layout.md), e lá dentro quem manda na posição é o Auto Layout. Você tem três saídas:
 
 - mudar a **ordem** dele com as setas do teclado;
 - ajustar gap, padding e alinhamento **do pai**;
@@ -39,19 +39,19 @@ Desfaça e aperte `K` antes de aumentar. A setinha normal (`V`) muda o tamanho d
 
 ## SOCORRO! Mudei o componente mestre e uma instância não mudou!!!
 
-Alguém mexeu naquela propriedade direto na instância, e ela virou um override. Selecione a instância, abra o menu de três pontinhos no topo do painel direito e escolha a opção de **reset**.
+Alguém mexeu naquela propriedade direto na [instância](../glossario_conceitos/instance.md), e ela virou um override. Selecione a instância, abra o menu de três pontinhos no topo do painel direito e escolha a opção de **reset**.
 
 Se mesmo assim não mudar, veja o ícone dela na lista de camadas. Se não for um losango, ela foi desvinculada (*detach*) e virou um frame comum. Aí só trocando por uma instância nova.
 
 ## SOCORRO! Não consigo apagar uma coisa de dentro da instância!!!
 
-Não pode mesmo, a estrutura vem do mestre. Você pode **esconder** a camada (`Ctrl + Shift + H`). Se está fazendo isso o tempo todo, o recado é que falta uma propriedade Boolean ou um slot no componente. Volte na [Aula 5](aula5_componentes_e_variantes.md).
+Não pode mesmo, a estrutura vem do mestre. Você pode **esconder** a camada (`Ctrl + Shift + H`). Se está fazendo isso o tempo todo, o recado é que falta uma propriedade Boolean ou um [slot](../glossario_conceitos/slot.md) no [componente](../glossario_conceitos/components.md). Volte na [Aula 5](<Aula 05 - Componentes e Variantes.md>).
 
 Existe também o `Ctrl + Alt + B`, que desvincula a instância. Ele resolve em dois segundos e te cobra com juros no dia em que o mestre mudar.
 
 ## SOCORRO! O Smart animate só dá um fade sem graça!!!
 
-O Figma não reconheceu que as duas camadas são a mesma. Confira se o nome é **exatamente** igual e se elas estão no **mesmo nível** da hierarquia nas duas telas. A explicação completa está na [Aula 7](aula7_prototipo.md).
+O Figma não reconheceu que as duas camadas são a mesma. Confira se o nome é **exatamente** igual e se elas estão no **mesmo nível** da hierarquia nas duas telas. A explicação completa está na [Aula 7](<Aula 07 - Protótipo.md>).
 
 ## SOCORRO! A posição Fixed está cinza e não me deixa clicar!!!
 
@@ -85,4 +85,4 @@ Acontece com todo mundo. Antes de jogar fora, tente nessa ordem:
 5. **Durma.** Amanhã você olha e acha o problema em cinco segundos.
 
 ---
-**Próximo passo:** você já sabe fazer e já sabe consertar. Falta fazer sozinho. Siga para o [Desafio Final](aula10_desafio_final.md).
+**Próximo passo:** você já sabe fazer e já sabe consertar. Falta fazer sozinho. Siga para o [Desafio Final](<Aula10 - Desafio Final.md>).

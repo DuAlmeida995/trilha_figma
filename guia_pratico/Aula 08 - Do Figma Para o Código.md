@@ -1,6 +1,6 @@
 # Aula 8: Do Figma para o Código
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Uma hora alguém vai ter que programar isso, e em projeto da EACH esse alguém costuma ser você mesmokkkkkkkk. Nessa aula a gente pega o `item_prato` e transforma em HTML e CSS.
 
@@ -14,7 +14,7 @@ Clique em um elemento e passe o mouse nos vizinhos. As distâncias aparecem na h
 
 ![item do cardápio com as distâncias de 8 e 12 pixels marcadas em volta da foto](assets/medidas.png)
 
-Mas repare que, como a gente usou Auto Layout, você nem precisa medir. Está tudo escrito no painel: gap 12, padding 8 e 16. É por isso que todo dev que recebe um Figma sem Auto Layout chora um pouquinho.
+Mas repare que, como a gente usou [Auto Layout](../glossario_conceitos/auto_layout.md), você nem precisa medir. Está tudo escrito no painel: gap 12, padding 8 e 16. É por isso que todo dev que recebe um Figma sem Auto Layout chora um pouquinho.
 
 ## O dicionário
 
@@ -35,15 +35,15 @@ Quase tudo que você configurou nas aulas anteriores tem tradução direta:
 | Drop shadow Y 6, blur 0 | `box-shadow: 0 6px 0 #93A7B5` |
 | Inner shadow | `box-shadow: inset ...` |
 | Clip content | `overflow: hidden` |
-| Estilo de cor | variável, tipo `var(--cor-tomate)` |
-| Componente | componente do seu framework |
-| Variante e propriedade | props |
+| [Estilo](../glossario_conceitos/styles.md) de cor | variável, tipo `var(--cor-tomate)` |
+| [Componente](../glossario_conceitos/components.md) | componente do seu framework |
+| [Variante](../glossario_conceitos/variant.md) e propriedade | props |
 
 ## Escrevendo o item
 
 O painel do Dev Mode gera um trecho de código para o que estiver selecionado. Ele é ótimo para copiar valores, mas ainda precisa de um cérebro humano: o Figma não sabe que aquilo é um `article`, nem quais classes você usa no projeto.
 
-O HTML segue a lista de camadas:
+O HTML segue a lista de [camadas](../glossario_conceitos/layer.md):
 
 ```html
 <article class="item-prato">
@@ -56,7 +56,7 @@ O HTML segue a lista de camadas:
 </article>
 ```
 
-E o CSS segue as tabelas da [Aula 4](aula4_auto_layout.md):
+E o CSS segue as tabelas da [Aula 4](<Aula 04 - Auto Layout.md>):
 
 ```css
 :root {
@@ -136,7 +136,7 @@ O nome do arquivo exportado é o nome da camada. Mais um motivo para não deixar
 
 - Marque as telas prontas como **Ready for dev**. Quem está programando para de perguntar "essa já é a final?".
 - Mostre os estados que não aparecem na tela bonita: e se a lista vier vazia? E se o nome do prato tiver duas linhas? E se a internet cair no meio?
-- Mande o link do protótipo junto. Nenhuma tela parada explica que a almôndega voa.
+- Mande o link do [protótipo](../glossario_conceitos/prototype.md) junto. Nenhuma tela parada explica que a almôndega voa.
 
 ---
-**Próximo passo:** em algum momento dessa trilha alguma coisa deu errado aí, tenho certeza ~~aqui deu bastante~~. Siga para a [Aula 9: Desfazendo Caquinhas](aula9_desfazendo_caquinhas.md).
+**Próximo passo:** em algum momento dessa trilha alguma coisa deu errado aí, tenho certeza ~~aqui deu bastante~~. Siga para a [Aula 9: Desfazendo Caquinhas](<Aula 09 - Desfazendo Caquinhas.md>).

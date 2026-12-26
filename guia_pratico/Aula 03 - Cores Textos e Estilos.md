@@ -1,6 +1,6 @@
 # Aula 3: Cores, Textos e Estilos
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Nessa aula a gente decide a cara do BandEACH uma vez só, salva, e nunca mais digita um código hexadecimal na vida. (Mentira, vai digitar sim, mas bem menos.)
 
@@ -87,4 +87,4 @@ Quer ver a mágica? Edite o `Cor / Azulejo` para um rosa horroroso e olhe a tela
 > **E esse tal de Variables que aparece em cima de Styles?** É o primo mais programador dos estilos. Uma variável guarda um valor puro (cor, número, texto, booleano) e pode ter **modos**, tipo claro e escuro, trocando tudo de uma vez. Para o BandEACH os estilos dão conta, mas se um dia alguém te pedir dark mode ou algo parecido, é ali que você vai olhar.
 
 ---
-**Próximo passo:** respire fundo e tome uma aguinha gelada, porque agora vem um dos recursos mais importante da trilha inteira. Siga para a [Aula 4: Auto Layout](aula4_auto_layout.md).
+**Próximo passo:** respire fundo e tome uma aguinha gelada, porque agora vem um dos recursos mais importante da trilha inteira. Siga para a [Aula 4: Auto Layout](<Aula 04 - Auto Layout.md>).

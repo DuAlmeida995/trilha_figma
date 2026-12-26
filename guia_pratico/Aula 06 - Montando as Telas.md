@@ -1,6 +1,6 @@
 # Aula 6: Montando as Telas
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Hora de juntar tudo. Se as aulas 4 e 5 foram a parte chata de separar as peças do Lego por cor, essa é a parte de montar a nossa construção.
 
@@ -27,11 +27,11 @@ Cardápio               390 × 844, Clip content ligado
         └── lista
 ```
 
-Repare que o `Cardápio` em si **não** tem Auto Layout. É de propósito: a barra de baixo e a almôndega precisam ficar livres.
+Repare que o `Cardápio` em si **não** tem [Auto Layout](../glossario_conceitos/auto_layout.md). É de propósito: a barra de baixo e a almôndega precisam ficar livres.
 
 ### O topo
 
-1. Escreva `BandEACH` com `Título / Grande` em Prato e coloque do lado uma instância da `fila`. Selecione os dois, `Shift + A`, horizontal, e no campo de **Gap** escolha **Auto**. Ele joga um para cada ponta. Chame de `linha_titulo`.
+1. Escreva `BandEACH` com `Título / Grande` em Prato e coloque do lado uma [instância](../glossario_conceitos/instance.md) da `fila`. Selecione os dois, `Shift + A`, horizontal, e no campo de **Gap** escolha **Auto**. Ele joga um para cada ponta. Chame de `linha_titulo`.
 2. Coloque cinco instâncias do `dia` lado a lado, `Shift + A`, gap 8. Chame de `dias`, troque os textos (SEG 14, TER 15, QUA 16, QUI 17, SEX 18) e ligue o `ativo` no QUA.
 3. Selecione as duas linhas e `Shift + A`:
 
@@ -150,11 +150,11 @@ Essa é rápida, porque o trabalho já foi feito. Fora das outras telas:
 
 1. Arraste uma instância do `modal`.
 2. Título `E aí, como tava?`, legenda `Almôndega ao sugo, almoço de quarta`.
-3. Dentro do slot, coloque cinco `estrela` vazias em um Auto Layout horizontal com gap Auto e W em Fill.
+3. Dentro do [slot](../glossario_conceitos/slot.md), coloque cinco `estrela` vazias em um Auto Layout horizontal com gap Auto e W em Fill.
 4. Primeiro botão: `Enviar avaliação`. Ligue o segundo e escreva `Agora não`.
 5. Com a instância selecionada, `Ctrl + Alt + G` para colocar ela dentro de um frame. Tire o Fill desse frame e chame de `Avaliação`.
 
 Olhe as três telas lado a lado (`Shift + 1`). Lembra da tela em branco? Pois é.
 
 ---
-**Próximo passo:** está tudo lindo e completamente parado. Siga para a [Aula 7: Dando Vida](aula7_prototipo.md).
+**Próximo passo:** está tudo lindo e completamente parado. Siga para a [Aula 7: Dando Vida](<Aula 07 - Protótipo.md>).

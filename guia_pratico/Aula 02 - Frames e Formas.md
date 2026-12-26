@@ -1,6 +1,6 @@
 # Aula 2: Frames e Formas
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Tela em branco dá medo porque ela não diz por onde começar. O truque é não começar pela tela, e sim por uma coisa pequena e concreta. No nosso caso: uma bandeja de bandejão.
 
@@ -17,7 +17,7 @@ Tudo no Figma mora dentro de um [Frame](../glossario_conceitos/frame.md). Na pá
 3. Dois cliques no nome dele e renomeie para `Cardápio`.
 4. Em **Fill**, troque o branco por `#DCE9F2`.
 
-Reserve. A gente volta nela na [Aula 6](aula6_montando_as_telas.md).
+Reserve. A gente volta nela na [Aula 6](<Aula 06 - Montando as Telas.md>).
 
 > Por que 390 × 844 e não o tamanho real da tela do celular, que tem muito mais pixels? Porque o Figma trabalha com pixels lógicos, os mesmos do CSS. O celular multiplica por 2 ou 3 na hora de mostrar.
 
@@ -94,8 +94,8 @@ Mas se der tente o arroz na mão! É uma boa de praticar e pegar o jeito das for
 
 Olhe para o painel da esquerda. Se tiver `Ellipse 47`, `Ellipse 48` e `Rectangle 112`, está na hora:
 
-1. Junte cada comida em um grupo (`Ctrl + G`) com nome de gente: `arroz`, `feijao`, `almondega`...
-2. Arraste cada comida para cima do seu compartimento. Ela tem que entrar **dentro** do frame `bandeja` na lista de camadas.
+1. Junte cada comida em um [grupo](../glossario_conceitos/group.md) (`Ctrl + G`) com nome de gente: `arroz`, `feijao`, `almondega`...
+2. Arraste cada comida para cima do seu compartimento. Ela tem que entrar **dentro** do frame `bandeja` na lista de [camadas](../glossario_conceitos/layer.md).
 3. Para centralizar, selecione a comida e o compartimento e use os botões de alinhamento no topo do painel direito (`Alt + H` e `Alt + V`).
 
 O nome da camada `almondega` vai importar **muito** na Aula 7. Guarde essa informação...
@@ -103,4 +103,4 @@ O nome da camada `almondega` vai importar **muito** na Aula 7. Guarde essa infor
 > Precisou aumentar ou diminuir uma comida? Use a tecla `K` (Scale) antes de arrastar o canto. Com a setinha normal, só a caixa muda e o raio, a sombra e o contorno ficam do tamanho antigo.
 
 ---
-**Próximo passo:** a bandeja está linda, mas os códigos de cor estão espalhados por aí. Siga para a [Aula 3: Cores, Textos e Estilos](aula3_cores_textos_e_estilos.md).
+**Próximo passo:** a bandeja está linda, mas os códigos de cor estão espalhados por aí. Siga para a [Aula 3: Cores, Textos e Estilos](<Aula 03 - Cores Textos e Estilos.md>).

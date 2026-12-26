@@ -1,6 +1,6 @@
 # Aula 1: Conhecendo a Interface
 
-Voltar ao [Guia Prático](README.md)
+Voltar ao [Guia Prático](../guia_pratico)
 
 Na aula passada criamos um arquivo com um nome maravilhoso e ficamos olhando para o nada. Agora é hora da gente descobrir o que é cada pedaço desse nadico de nada.
 
@@ -14,7 +14,7 @@ Fique com o Figma aberto do lado enquanto lê, se alguma coisa estiver um pouco 
 2. **Canvas.** A área de trabalho. Ela é praticamente infinita, então pode espalhar rascunho, print de referência ~~e tentativa frustrada à vontade~~.
 3. **Propriedades.** O painel que mais muda. Sem nada selecionado ele fala da página. Com um retângulo selecionado, fala do retângulo. Se um botão sumiu daqui, quase sempre é porque selecionamos outra coisa sem querer.
 4. **Ferramentas.** Onde você pega as formas, o texto e a seta de seleção.
-5. **Play e Share.** O play roda o protótipo, e o Share convida seus eachamigos para mexer junto no arquivo.
+5. **Play e Share.** O play roda o [protótipo](../glossario_conceitos/prototype.md), e o Share convida seus eachamigos para mexer junto no arquivo.
 
 ## A barra de ferramentas
 
@@ -22,7 +22,7 @@ Fique com o Figma aberto do lado enquanto lê, se alguma coisa estiver um pouco 
 
 Os atalhos são de uma letra só, então vale a pena decorar pelo menos `V`, `F`, `R`, `O` e `T`. Se você se perder em alguma ferramenta estranha, aperte `V` para voltar para a setinha. Ou `Esc` até passar.
 
-As três opções da direita mudam o modo do editor inteiro. A gente vai mexer mais no **Design**, porém falaremos do **Dev Mode** na [Aula 8](aula8_do_figma_para_o_codigo.md).
+As três opções da direita mudam o modo do editor inteiro. A gente vai mexer mais no **Design**, porém falaremos do [**Dev Mode**](../glossario_conceitos/dev_mode.md) na [Aula 8](<Aula 08 - Do Figma Para o Código.md>).
 
 > No Mac, onde estiver escrito `Ctrl` leia `Cmd`, e onde estiver `Alt` leia `Option`.
 
@@ -36,7 +36,7 @@ Essa parte é mais aprender fazendo do que lendo, então mãos à obra! Desenhe 
 | dar zoom | `Ctrl` + rolagem do mouse |
 | ver tudo de uma vez | `Shift + 1` |
 | focar no que está selecionado | `Shift + 2` |
-| entrar em um frame ou grupo | clique duplo nele |
+| entrar em um [frame](../glossario_conceitos/frame.md) ou [grupo](../glossario_conceitos/group.md) | clique duplo nele |
 | selecionar direto uma camada lá do fundo | `Ctrl` + clique |
 | voltar do filho para o pai | `Shift + Enter` |
 | duplicar arrastando | `Alt` + arrastar |
@@ -53,7 +53,7 @@ Apague os retângulos de teste e vamos deixar a nossa casinha arrumada:
 2. No painel da esquerda, clique no `+` ao lado de **Pages** até ter três páginas.
 3. Dê dois cliques no nome de cada uma e chame de:
    - `Telas`, onde fica o app de verdade;
-   - `Componentes`, onde ficam as peças reutilizáveis (Aula 5);
+   - `Componentes`, onde ficam as [peças reutilizáveis](../glossario_conceitos/components.md) (Aula 5);
    - `Rascunho`, onde vale tudo e podemos brincar a vontade.
 
 Separar assim parece frescura com três telas, porém é boa prática, pois conforme aumentamos os números de telas (por exemplo com trinta) é o que impede alguém de apagar o botão mestre achando que era lixo.
@@ -67,4 +67,4 @@ Confira se você consegue, sem olhar para cima:
 - [ ] duplicar uma forma sem usar `Ctrl + C`.
 
 ---
-**Próximo passo:** hora de desenhamos alguma coisa. Siga para a [Aula 2: Frames e Formas](aula2_frames_e_formas.md).
+**Próximo passo:** hora de desenhamos alguma coisa. Siga para a [Aula 2: Frames e Formas](<Aula 02 - Frames e Formas.md>).
