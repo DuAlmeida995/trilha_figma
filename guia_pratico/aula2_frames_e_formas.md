@@ -78,7 +78,7 @@ Repare que é sempre a mesma receita: forma escura, forma clara deslocada, brilh
 
 ### As operações booleanas
 
-O `Union` que a gente usou tem três irmãos. Se você já fez teoria dos conjuntos, parabéns, finalmente serviu:
+O `Union` que a gente usou tem três irmãos. Se você já fez teoria dos conjuntos, parabéns, finalmente serviu pra algo! :D
 
 ![union, subtract, intersect e exclude aplicados em dois círculos](assets/booleanas.png)
 
@@ -88,7 +88,7 @@ O resultado continua editável: dois cliques e você consegue mexer nos círculo
 
 ~~Poxa :(~~ Justo. Baixe os arquivos da pasta [assets/kit](assets/kit) (abra o arquivo no GitHub e clique no botão de download) e arraste os `.svg` para dentro do Figma. Eles chegam como vetores editáveis, já no tamanho certo da bandeja: `arroz`, `feijao`, `almondega`, `salada`, `laranja`, `suco` e um `pvt` para os vegetarianos.
 
-Só peço uma coisa: tente fazer pelo menos o arroz na mão. É nele que você pega o jeito das formas.
+Mas se der tente o arroz na mão! É uma boa de praticar e pegar o jeito das formas ;)
 
 ## Arrumando as camadas
 
@@ -98,7 +98,7 @@ Olhe para o painel da esquerda. Se tiver `Ellipse 47`, `Ellipse 48` e `Rectangle
 2. Arraste cada comida para cima do seu compartimento. Ela tem que entrar **dentro** do frame `bandeja` na lista de camadas.
 3. Para centralizar, selecione a comida e o compartimento e use os botões de alinhamento no topo do painel direito (`Alt + H` e `Alt + V`).
 
-O nome da camada `almondega` vai importar **muito** na Aula 7. Guarde essa informação.
+O nome da camada `almondega` vai importar **muito** na Aula 7. Guarde essa informação...
 
 > Precisou aumentar ou diminuir uma comida? Use a tecla `K` (Scale) antes de arrastar o canto. Com a setinha normal, só a caixa muda e o raio, a sombra e o contorno ficam do tamanho antigo.
 
