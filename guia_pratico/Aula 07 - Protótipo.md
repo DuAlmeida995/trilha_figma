@@ -75,11 +75,9 @@ Fazendo só isso, a pessoa consegue dar uma nota, mas não mudar de ideia. Para 
 1. Selecione o `Cardápio` e, em **Flow starting point**, clique no `+`. Isso diz ao Figma onde o protótipo começa.
 2. Clique no play lá em cima (ou `Shift + Espaço` para ver uma prévia sem sair do editor).
 
-Compare com o meu:
+Compare com esse: (gifabaixodêplayneleporfavor)
 
 ![protótipo do BandEACH em uso](assets/prototipo.gif)
-
-**No celular:** instale o aplicativo do Figma, entre com a mesma conta e abra o arquivo por lá. É outra experiência. Botão que parecia enorme no monitor fica minúsculo no dedão, e é melhor descobrir isso agora do que depois de programar.
 
 **Para mandar para alguém:** no modo de apresentação, clique em **Share prototype** e copie o link. A pessoa não precisa saber usar o Figma.
 
