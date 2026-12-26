@@ -6,7 +6,7 @@ Se você só puder aprender uma coisa dessa trilha, que seja essa. E se você j�
 
 ## O problema
 
-Alguém pede para trocar o texto de um botão. O que acontece?
+Alguém pede para trocar o texto de um botão. O que acontece? (gifs abaixo, por favor dê play neles kkkkkk)
 
 ![botão sem auto layout deixando o texto vazar e botão com auto layout crescendo junto](assets/botao_cresce.gif)
 
@@ -108,7 +108,6 @@ Com o que você já sabe, faça estes dois e deixe na página `Componentes`. Os 
 
 **O dia da semana:** `QUA` em `Texto / Legenda` e `16` em `Título / Médio`, os dois em Prato. Vertical, gap 2, centralizado, raio 12, fundo Tomate Escuro, altura Fixed 60 e largura Fixed 62.
 
-Se travar em algum, tente explicar em voz alta o layout como se fosse HTML: "tem uma div em coluna, dentro dela tem...". Funciona estranhamente bem.
 
 ---
-**Próximo passo:** você fez um item de cardápio lindo. Precisamos de cinco. Siga para a [Aula 5: Componentes e Variantes](aula5_componentes_e_variantes.md) antes de apertar `Ctrl + D`.
+**Próximo passo:** você fez um item de cardápio lindo (eba :D). Precisamos de cinco (poxa :( ). Siga para a [Aula 5: Componentes e Variantes](aula5_componentes_e_variantes.md) antes de apertar `Ctrl + D`.
