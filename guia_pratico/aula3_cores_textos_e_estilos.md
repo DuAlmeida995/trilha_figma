@@ -6,8 +6,6 @@ Nessa aula a gente decide a cara do BandEACH uma vez só, salva, e nunca mais di
 
 ## Escolhendo as cores
 
-Um jeito bom de fugir da paleta genérica azul com roxo é roubar as cores de alguma coisa que existe. O nosso tema é bandejão, então as cores saíram da bandeja:
-
 ![paleta do BandEACH: Tomate, Mostarda, Azulejo, Feijão, Prato e Alface](assets/cores.png)
 
 | Nome | Hex | Onde usar |
