@@ -39,4 +39,4 @@ Com o Figma aberto, a tela inicial (Dashboard) pode parecer um pouco vazia no co
 Tudo pronto! Seu ambiente está configurado, você tem uma conta Pro, um arquivo em branco te esperando, e muita força e dedicação para aprender. Agora já podemos começar a sujar as mãos nas próximas aulas hehehe.
 
 ---
-**Próximo passo:** Vamos entender como organizar a nossa tela. Siga para a [Aula 1: (nome da aula01)]
+**Próximo passo:** Vamos entender como organizar a nossa tela. Siga para a [Aula 1: (aula01_conhecendo_a_interface.md)]
