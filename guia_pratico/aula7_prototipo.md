@@ -83,11 +83,5 @@ Compare com o meu:
 
 **Para mandar para alguém:** no modo de apresentação, clique em **Share prototype** e copie o link. A pessoa não precisa saber usar o Figma.
 
-## Teste com um humano
-
-Falta a parte que quase todo mundo pula. Entregue o celular para alguém que nunca viu o projeto, fale só "avalia a almôndega de hoje" e **fique quieto**. Não aponte, não explique, não faça careta.
-
-Onde a pessoa hesitar ou clicar errado, a culpa é do layout, não dela. Anote, arrume e chame outra pessoa.
-
 ---
 **Próximo passo:** agora que está decidido como o app funciona, dá para começar a programar. Siga para a [Aula 8: Do Figma para o Código](aula8_do_figma_para_o_codigo.md).
