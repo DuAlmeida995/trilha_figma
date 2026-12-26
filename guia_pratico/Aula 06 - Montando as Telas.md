@@ -2,7 +2,7 @@
 
 Voltar ao [Guia Prático](README.md)
 
-Hora de juntar tudo. Se as aulas 4 e 5 foram a parte chata de separar as peças do Lego por cor, essa é a parte de montar o castelo.
+Hora de juntar tudo. Se as aulas 4 e 5 foram a parte chata de separar as peças do Lego por cor, essa é a parte de montar a nossa construção.
 
 ## Tela 1: Cardápio
 
