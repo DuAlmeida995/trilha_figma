@@ -11,11 +11,25 @@ O Figma tem um plano gratuito muitissimo bom, mas ele possui algumas limitaçõe
 seres com muita sapiciência e esperteza que passou na USP, nós vamos usar o **Figma for Education**, que libera o plano **Professional de graça**.
 
 **Como garantir sua conta Pro:**
+
+Primeiro, prove que você é estudante:
+
 1. Acesse a página do [Figma para Educação](https://www.figma.com/education/).
 2. Clique em **Get verified/Faça sua verificação**.
 3. Crie sua conta usando o seu e-mail institucional (o seu `@usp.br`).
-4. Preencha o formulário rápido informando que você é estudante. O Figma costuma aprovar rapidamente.
-5. Pronto! Agora você tem acesso a recursos avançados (como o Dev Mode completo) sem pagar nada.
+4. Preencha o formulário informando que você é estudante e espere a aprovação.
+
+Agora a pegadinha: ser aprovado **não** muda o seu plano sozinho. Você ainda precisa passar o seu time para o plano Education:
+
+5. Entre em [figma.com](https://www.figma.com) com a mesma conta que foi verificada.
+6. Na barra lateral esquerda, clique na etiqueta **Free**, ao lado do nome do seu time.
+7. Escolha o plano **Education** e vá até **Complete upgrade**.
+
+Pronto! Se a etiqueta **Free** sumiu, deu certo, e você tem os recursos avançados (como o Dev Mode completo) sem pagar nada.
+
+> **Fique esperto:**
+> - A verificação vale por **um ano**. Depois disso, se ainda for estudante, é só pedir de novo.
+> - Não troque o e-mail da conta depois de verificar, senão você perde o status de estudante.
 
 ## 2. Browser e Desktop App
 
