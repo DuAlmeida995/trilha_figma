@@ -118,9 +118,7 @@ Resultado:
 
 ![à esquerda o desenho do item, à direita o mesmo item renderizado pelo navegador, idênticos](assets/figma_vs_navegador.png)
 
-Compare as camadas do Figma com as tags do HTML. É a mesma árvore, com os mesmos nomes. Quem organiza bem o arquivo já fez metade do front.
-
-> Na vida real, troque o `width: 342px` por `width: 100%` e deixe o container decidir. O 342 é só o que sobra em uma tela de 390.
+Compare as camadas do Figma com as tags do HTML. É a mesma árvore, com os mesmos nomes, quem organiza bem o arquivo já poupa muito dor de cabeça.
 
 ## Exportando os desenhos
 
@@ -141,4 +139,4 @@ O nome do arquivo exportado é o nome da camada. Mais um motivo para não deixar
 - Mande o link do protótipo junto. Nenhuma tela parada explica que a almôndega voa.
 
 ---
-**Próximo passo:** em algum momento dessa trilha alguma coisa deu errado aí, tenho certeza. Siga para a [Aula 9: Desfazendo Caquinhas](aula9_desfazendo_caquinhas.md).
+**Próximo passo:** em algum momento dessa trilha alguma coisa deu errado aí, tenho certeza ~~aqui deu bastante~~. Siga para a [Aula 9: Desfazendo Caquinhas](aula9_desfazendo_caquinhas.md).
