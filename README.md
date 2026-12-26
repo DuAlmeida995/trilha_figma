@@ -34,6 +34,10 @@ O material está dividido em três seções principais:
 
 Esse material foi sendo feito conforme eu próprio ia aprendendo sobre Figma, então qualquer sugestão que você tenha de como melhorar algo ou alguma dúvida que surgiu, fique a vontade para entrar em contato comigo ;).
 
+## Link do projeto desenvolvido para a trilha
+
+https://www.figma.com/design/DfBFaRyxAvP79nF5Ph6yNF/BandEACH?node-id=0-1&t=vvttycSFCRBz4w1k-1
+
 ## Navegação
 
 - [Guia Prático](guia_pratico)
