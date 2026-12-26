@@ -88,7 +88,7 @@ Mas se der tente o arroz na mão! É uma boa de praticar e pegar o jeito das for
 
 ## Arrumando as camadas
 
-Olhe para o painel da esquerda. Se tiver `Ellipse 47`, `Ellipse 48` e `Rectangle 112`, está na hora:
+Olhe para o painel da esquerda. Se tiver `Ellipse 47`, `Ellipse 48` e `Rectangle 112` ou coisa parecida, então é chegada a hora:
 
 1. Junte cada comida em um [grupo](../glossario_conceitos/group.md) (`Ctrl + G`) com nome de gente: `arroz`, `feijao`, `almondega`...
 2. Arraste cada comida para cima do seu compartimento. Ela tem que entrar **dentro** do frame `bandeja` na lista de [camadas](../glossario_conceitos/layer.md).
