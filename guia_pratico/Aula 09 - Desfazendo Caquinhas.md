@@ -6,8 +6,6 @@ Lá estava você, arrastando frames com a elegância de um bailarino, até que..
 
 Calma. Quase tudo tem volta. Aqui estão as caquinhas mais comuns e como sair delas.
 
-> Este capítulo é um primo do [Desfazendo Caquinhas](https://github.com/ConwayUSP/Git_Github/blob/main/guia_pratico/11_desfazendo_caquinhas.md) da trilha de Git & GitHub, que recomendo fortemente.
-
 ## SOCORRO! Quero voltar no tempo!!!
 
 Se foi agora há pouco, `Ctrl + Z` até passar a vergonha.
