@@ -74,15 +74,5 @@ Vale lembrar que a verificação de estudante vence depois de um ano. Se parou d
 
 Quem criou usou uma fonte que você não tem. O Figma avisa com um ícone de **A?** e deixa você escolher uma substituta. Para não causar isso nos outros, prefira fontes do Google Fonts, que já vêm no Figma para todo mundo.
 
-## SOCORRO! Está tudo certo, mas está feio!!!
-
-Acontece com todo mundo. Antes de jogar fora, tente nessa ordem:
-
-1. **Alinhe.** Escolha uma margem e faça tudo encostar nela.
-2. **Dê espaço.** Dobre o padding que estiver te incomodando.
-3. **Tire coisa.** Uma cor a menos, um tamanho de fonte a menos.
-4. **Aumente a diferença.** Se o título e o texto são quase do mesmo tamanho, nenhum dos dois manda.
-5. **Durma.** Amanhã você olha e acha o problema em cinco segundos.
-
 ---
-**Próximo passo:** você já sabe fazer e já sabe consertar. Falta fazer sozinho. Siga para o [Desafio Final](<Aula10 - Desafio Final.md>).
+**Próximo passo:** você já sabe fazer e já sabe consertar. Falta o desafio final. Siga para o [Desafio Final](<Aula10 - Desafio Final.md>).
