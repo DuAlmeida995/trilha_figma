@@ -49,7 +49,7 @@ O resto dos atalhos mora no [Guia de Atalhos](../guia_atalhos_ferramentas/README
 
 Apague os retângulos de teste e vamos deixar a nossa casinha arrumada:
 
-1. Renomeie o arquivo para `BandEACH` (adeus, `algumNomeMuitoLegalToSemIdeias...`, você foi importante, estará para sempre nos nossos corações e jamais será esquecido).
+1. Renomeie o arquivo para `BandEACH` (adeus, `algumNomeMuitoLegalToSemIdeias`, você foi importante, estará para sempre nos nossos corações e jamais será esquecido).
 2. No painel da esquerda, clique no `+` ao lado de **Pages** até ter três páginas.
 3. Dê dois cliques no nome de cada uma e chame de:
    - `Telas`, onde fica o app de verdade;
