@@ -5,6 +5,19 @@ Bem-vindo(a) ao guia prático de Figma! Antes de começarmos a fazer nossas arte
 A boa notícia? O Figma é incrivelmente leve e você não precisa ter um PC que consegue rodar Clair Obscur Expedition 33 no máximo para poder utilizá-lo. Sendo possível inclusive, acessar o Figma pelo navegador mesmo,
 sem precisar instalar nada, caso assim você queira.
 
+## Mas por que aprender Figma?
+
+Porque quase tudo que tem uma tela passou por um desenho antes. O app do banco, o site da faculdade (tá, talvez esse nãokkkkk), o menu do seu jogo favorito: antes de virar código, alguém decidiu onde ficava cada botão.
+
+E no Figma dá para desenhar praticamente tudo isso:
+
+- **Sites:** do seu portfólio à página de alguma entidade muito legal (tipo a SSI <3 )
+- **Aplicativos:** todas as telas, com direito a clicar nos botões e navegar como se o app já existisse.
+- **Interfaces de jogos:** menu, inventário, barra de vida e tudo mais daquele joguinho que você jura que um dia vai terminar.
+- **Slides, cartazes e posts:** para algum seminário ou evento que você queira divulgar.
+
+O melhor é que errar aqui é de boas, pois mudar um botão de lugar no Figma, por exemplo, leva dois segundos (ok talvez um pouco mais, mas juro que é rápido).
+
 ## 1. A Maracutaia de como conseguir Conta Pro no Figma sem gastar 1 centavo (Ou obrigado Deus por termos Email USP)
 
 O Figma tem um plano gratuito muitissimo bom, mas ele possui algumas limitações, como a quantidade de arquivos e páginas que você pode criar dentro de um time, além de não ser possível acessar o [DevMode](../glossario_conceitos/dev_mode.md). Como somos
